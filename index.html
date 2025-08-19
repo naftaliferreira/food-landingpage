@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Food Brazil | Promoting Healthy Nutrition</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .hero-section {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2080&q=80');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .counter {
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card {
+            transition: transform 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .slide-up {
+            animation: slideUp 0.8s ease-out;
+        }
+        
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+        
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+        
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Header/Navigation -->
+    <header class="fixed w-full bg-white shadow-md z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="w-12 h-12 bg-emerald-600 rounded-full flex items-center justify-center text-white font-bold text-xl mr-2">
+                    RFB
+                </div>
+                <span class="heading-font text-xl font-semibold text-emerald-800">Real Food Brazil</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#mission" class="text-emerald-800 hover:text-emerald-600 transition">Mission</a>
+                <a href="#impact" class="text-emerald-800 hover:text-emerald-600 transition">Impact</a>
+                <a href="#testimonials" class="text-emerald-800 hover:text-emerald-600 transition">Stories</a>
+                <a href="#help" class="text-emerald-800 hover:text-emerald-600 transition">Get Involved</a>
+            </div>
+            <button class="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-full transition transform hover:scale-105">
+                Donate <i class="fas fa-heart ml-1"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section min-h-screen flex items-center justify-center text-white pt-16">
+        <div class="container mx-auto px-6 text-center fade-in">
+            <h1 class="heading-font text-4xl md:text-6xl font-bold mb-6 slide-up">
+                Nourishing Brazil <br>With Real Food
+            </h1>
+            <p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto slide-up delay-1">
+                We're transforming communities through access to healthy, sustainable, and culturally appropriate food.
+            </p>
+            <div class="slide-up delay-2">
+                <button class="bg-amber-500 hover:bg-amber-600 text-white px-8 py-3 rounded-full text-lg font-medium mr-4 transition transform hover:scale-105">
+                    Learn More
+                </button>
+                <button class="border-2 border-white hover:bg-white hover:text-emerald-800 px-8 py-3 rounded-full text-lg font-medium transition transform hover:scale-105">
+                    Our Mission
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Values Section -->
+    <section id="mission" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold text-emerald-800 mb-4">Our Mission & Values</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-amber-50 p-8 rounded-lg shadow-md slide-up">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl mb-6">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Real Food</h3>
+                    <p class="text-gray-700">
+                        We define real food as fresh, minimally processed, culturally appropriate, and sustainably produced. Food that nourishes both people and the planet.
+                    </p>
+                </div>
+                
+                <div class="bg-amber-50 p-8 rounded-lg shadow-md slide-up delay-1">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl mb-6">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Community First</h3>
+                    <p class="text-gray-700">
+                        Our programs are designed with and by local communities, respecting traditional knowledge while introducing sustainable innovations.
+                    </p>
+                </div>
+                
+                <div class="bg-amber-50 p-8 rounded-lg shadow-md slide-up delay-2">
+                    <div class="w-16 h-16 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-2xl mb-6">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Sustainable Impact</h3>
+                    <p class="text-gray-700">
+                        We're committed to solutions that create lasting change, from urban gardens to farmer training programs that regenerate Brazil's ecosystems.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="py-20 bg-emerald-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">Our Impact in Brazil</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div class="p-6 slide-up">
+                    <div class="text-5xl font-bold mb-2 counter" data-target="127">0</div>
+                    <div class="text-amber-300 font-medium">Communities Reached</div>
+                </div>
+                
+                <div class="p-6 slide-up delay-1">
+                    <div class="text-5xl font-bold mb-2 counter" data-target="520">0</div>
+                    <div class="text-amber-300 font-medium">Family Farms Supported</div>
+                </div>
+                
+                <div class="p-6 slide-up delay-2">
+                    <div class="text-5xl font-bold mb-2 counter" data-target="3800">0</div>
+                    <div class="text-amber-300 font-medium">Tons of Food Distributed</div>
+                </div>
+                
+                <div class="p-6 slide-up delay-3">
+                    <div class="text-5xl font-bold mb-2 counter" data-target="24">0</div>
+                    <div class="text-amber-300 font-medium">School Programs</div>
+                </div>
+            </div>
+            
+            <div class="mt-16 bg-emerald-900 rounded-lg p-8 slide-up">
+                <div class="md:flex items-center">
+                    <div class="md:w-1/2 mb-6 md:mb-0">
+                        <h3 class="heading-font text-2xl font-semibold mb-4">Our Approach to Change</h3>
+                        <p class="text-emerald-200">
+                            We work at multiple levels - from supporting small-scale farmers with sustainable techniques to educating urban communities about nutrition and cooking real food on a budget.
+                        </p>
+                    </div>
+                    <div class="md:w-1/2">
+                        <div class="bg-emerald-700 rounded-lg p-4">
+                            <div class="flex justify-between mb-2 text-sm">
+                                <span>Urban Gardens</span>
+                                <span>78%</span>
+                            </div>
+                            <div class="w-full bg-emerald-600 rounded-full h-2.5">
+                                <div class="bg-amber-400 h-2.5 rounded-full" style="width: 78%"></div>
+                            </div>
+                            
+                            <div class="flex justify-between mb-2 text-sm mt-4">
+                                <span>Farmer Training</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="w-full bg-emerald-600 rounded-full h-2.5">
+                                <div class="bg-amber-400 h-2.5 rounded-full" style="width: 65%"></div>
+                            </div>
+                            
+                            <div class="flex justify-between mb-2 text-sm mt-4">
+                                <span>School Programs</span>
+                                <span>92%</span>
+                            </div>
+                            <div class="w-full bg-emerald-600 rounded-full h-2.5">
+                                <div class="bg-amber-400 h-2.5 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold text-emerald-800 mb-4">Stories of Change</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-amber-50 p-8 rounded-lg shadow-md slide-up">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Ana" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-emerald-800">Ana Silva</h4>
+                            <p class="text-sm text-gray-600">Farmer, Bahia</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "With Real Food Brazil's training, I transformed my small plot into a productive agroforestry system. Now I grow diverse crops sustainably while preserving our land."
+                    </p>
+                    <div class="mt-4 text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card bg-amber-50 p-8 rounded-lg shadow-md slide-up delay-1">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Carlos" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-emerald-800">Carlos Mendes</h4>
+                            <p class="text-sm text-gray-600">School Principal, São Paulo</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Our school garden program changed everything. Kids who never touched vegetables now grow and love them. The nutrition education reaches families too."
+                    </p>
+                    <div class="mt-4 text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card bg-amber-50 p-8 rounded-lg shadow-md slide-up delay-2">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden mr-4">
+                            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80" alt="Maria" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-emerald-800">Maria Oliveira</h4>
+                            <p class="text-sm text-gray-600">Community Leader, Rio de Janeiro</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic">
+                        "Our favela's urban garden provides fresh food and jobs. Real Food Brazil helped us turn vacant land into a thriving community resource."
+                    </p>
+                    <div class="mt-4 text-amber-500">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Help Section -->
+    <section id="help" class="py-20 bg-emerald-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="heading-font text-3xl md:text-4xl font-bold text-emerald-800 mb-4">How You Can Help</h2>
+                <div class="w-24 h-1 bg-amber-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md text-center slide-up">
+                    <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-3xl mx-auto mb-6">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Donate</h3>
+                    <p class="text-gray-700 mb-4">
+                        Your financial support helps us expand our programs and reach more communities across Brazil.
+                    </p>
+                    <button class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-2 rounded-full text-sm font-medium transition transform hover:scale-105">
+                        Give Now
+                    </button>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center slide-up delay-1">
+                    <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-3xl mx-auto mb-6">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Volunteer</h3>
+                    <p class="text-gray-700 mb-4">
+                        Share your skills and time. We need educators, gardeners, and community organizers.
+                    </p>
+                    <button class="bg-amber-500 hover:bg-amber-600 text-white px-6 py-2 rounded-full text-sm font-medium transition transform hover:scale-105">
+                        Join Us
+                    </button>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md text-center slide-up delay-2">
+                    <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-600 text-3xl mx-auto mb-6">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 class="heading-font text-xl font-semibold text-emerald-800 mb-3">Spread the Word</h3>
+                    <p class="text-gray-700 mb-4">
+                        Follow us on social media and help raise awareness about real food and food justice.
+                    </p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="text-emerald-600 hover:text-emerald-800 text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-emerald-600 hover:text-emerald-800 text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-emerald-600 hover:text-emerald-800 text-xl"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-emerald-800 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-2xl mx-auto slide-up">
+                <h2 class="heading-font text-3xl font-bold mb-4">Stay Connected</h2>
+                <p class="mb-8 text-emerald-200">
+                    Subscribe to our newsletter for updates on our work, stories from the field, and ways to get involved.
+                </p>
+                <form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto">
+                    <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-amber-500">
+                    <button type="submit" class="bg-amber-500 hover:bg-amber-600 px-6 py-3 rounded-full font-medium transition transform hover:scale-105">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 bg-emerald-600 rounded-full flex items-center justify-center text-white font-bold text-lg mr-2">
+                            RFB
+                        </div>
+                        <span class="heading-font text-lg font-semibold">Real Food Brazil</span>
+                    </div>
+                    <p class="text-emerald-300 text-sm">
+                        Promoting healthy, sustainable, and culturally appropriate food for all Brazilians since 2010.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="heading-font text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-emerald-300 hover:text-white transition text-sm">About Us</a></li>
+                        <li><a href="#" class="text-emerald-300 hover:text-white transition text-sm">Our Programs</a></li>
+                        <li><a href="#" class="text-emerald-300 hover:text-white transition text-sm">Get Involved</a></li>
+                        <li><a href="#" class="text-emerald-300 hover:text-white transition text-sm">News & Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="heading-font text-lg font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-emerald-300 text-sm">
+                        <li class="flex items-center"><i class="fas fa-map-marker-alt mr-2"></i> Rua das Flores, 123, São Paulo</li>
+                        <li class="flex items-center"><i class="fas fa-phone mr-2"></i> +55 11 9876-5432</li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-2"></i> contact@realfoodbrazil.org</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="heading-font text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-700 transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-700 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-700 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center text-white hover:bg-emerald-700 transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-emerald-800 mt-12 pt-8 text-center text-sm text-emerald-400">
+                <p>© 2023 Real Food Brazil. All rights reserved. | <a href="#" class="hover:text-white transition">Privacy Policy</a> | <a href="#" class="hover:text-white transition">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Counter animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 200; // The lower the faster
+            
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+                
+                if(count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.innerText = target;
+                }
+            });
+        }
+        
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    if (entry.target.classList.contains('counter')) {
+                        animateCounters();
+                    }
+                    
+                    // Add animation classes when element is in view
+                    if (entry.target.classList.contains('fade-in')) {
+                        entry.target.style.opacity = '1';
+                    }
+                    
+                    if (entry.target.classList.contains('slide-up')) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                    
+                    // Stop observing after animation triggers
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all elements with animation classes
+        document.querySelectorAll('.fade-in, .slide-up, .counter').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
